@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ann Zhou — Hardware Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hw-card {
+            margin-bottom: 65px;
+        }
+
+        .hw-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .hw-header h2 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin: 0;
+        }
+
+        .hw-date {
+            font-family: monospace;
+            font-size: 0.9rem;
+            color: #58a6ff;
+        }
+
+        .hw-split {
+            display: flex;
+            gap: 15px;
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 15px;
+            height: 350px;
+            box-sizing: border-box;
+        }
+
+        .hw-split.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .carousel-box {
+            flex: 1 1 0;
+            min-width: 0;
+            min-height: 0;
+            position: relative;
+            background: #000000;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .carousel-slide {
+            display: none;
+            width: 100%;
+            height: 100%;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .carousel-slide.active {
+            display: flex;
+        }
+
+        .carousel-slide img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(22, 27, 34, 0.85);
+            color: #ffffff;
+            border: 1px solid #30363d;
+            border-radius: 50%;
+            width: 34px;
+            height: 34px;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s;
+            z-index: 2;
+        }
+
+        .carousel-btn:hover {
+            background: #30363d;
+        }
+
+        .carousel-btn.prev {
+            left: 10px;
+        }
+
+        .carousel-btn.next {
+            right: 10px;
+        }
+
+        .carousel-counter {
+            position: absolute;
+            bottom: 8px;
+            right: 12px;
+            background: rgba(13, 17, 23, 0.8);
+            color: #8b949e;
+            font-family: monospace;
+            font-size: 0.75rem;
+            padding: 3px 8px;
+            border-radius: 4px;
+        }
+
+        .hw-desc-box {
+            flex: 1 1 0;
+            min-width: 0;
+            min-height: 0;
+            background: #0d1117;
+            border-radius: 6px;
+            padding: 22px;
+            overflow-y: auto;
+            color: #c9d1d9;
+            font-size: 0.96rem;
+            line-height: 1.65;
+            box-sizing: border-box;
+        }
+
+        .hw-desc-box p {
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .hw-split, .hw-split.reverse {
+                flex-direction: column;
+                height: auto;
+            }
+            .carousel-box {
+                height: 280px;
+            }
+            .hw-desc-box {
+                max-height: 320px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <span class="logo">Ann Zhou</span>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="projects.html">Software Projects</a>
+            <a href="hardware.html" class="active">Hardware Projects</a>
+            <a href="overleaf.html">Overleaf</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+   <main class="container">
+        <h1 class="page-title">Hardware Projects</h1>
+        <p class="page-intro">
+            Here's a good summary of my hardware projects over the past few months. I've only started exploring this field less than a year ago (actually, 8 months), but I think i've made good progress in that time. What was I doing before then? I couldn't tell ya. probably trying to get my life together as a wee little freshman and sophomore. I'm pretty proud of the progress that i've made thus far, even if it's not too much. Sometimes I look back at old photos and i think, "wow, I did that in like a month? sheesh, i had too much time on my hands." so, yeah. enjoy. 
+        </p>
+
+
+
+        <!-- 1. FENCING EQUIPMENT (Left: Photos | Right: Description) -->
+        <section class="hw-card">
+            <div class="hw-header">
+                <h2>Fencing Equipment Repair</h2>
+                <span class="hw-date">Est. Started: Fall 2026</span>
+            </div>
+            <div class="hw-split">
+                <div class="carousel-box" data-carousel>
+                    <div class="carousel-slide active"><img src="FencingBlades.png" alt="Fencing Blades"></div>
+                    <div class="carousel-slide"><img src="FencingBucket.png" alt="Fencing Bucket"></div>
+                    <div class="carousel-slide"><img src="FencingGoodHBC.png" alt="Fencing Good HBC"></div>
+                    <button class="carousel-btn prev" aria-label="Previous photo">&#10094;</button>
+                    <button class="carousel-btn next" aria-label="Next photo">&#10095;</button>
+                    <span class="carousel-counter">1 / 3</span>
+                </div>
+                <div class="hw-desc-box">
+                    <p>I was a JV fencer my freshman year and a Varsity fencer my sophomore year. This year, because of employment and academic commitments, I am not participating as an athlete, per se, but rather as the equipment manager. I've fixed a large handful of head cords, body cords, and foil blades. I would consider myself pretty well versed in the world of soldering and head cord &amp; body cords, but I am still learing more about blades, especially foil and epee. I am a saber fencer myself, but it doesn't hurt nobody to learn more. This season alone I've fixed about a dozen foil blades specifically, maybe 30 ish head cords because those dont take too long, and maybe 20-25 body cords. I should keep count. I bet that'll come in handy. Oh, well.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 6-DOF ARM (Right: Photos | Left: Description) -->
+        <section class="hw-card">
+            <div class="hw-header">
+                <h2>6-DOF Robotic Arm, kinda</h2>
+                <span class="hw-date">Est. Started: Summer 2026</span>
+            </div>
+            <div class="hw-split reverse">
+                <div class="carousel-box" data-carousel>
+                    <div class="carousel-slide active"><img src="6DOFPrint.png" alt="6DOF Print"></div>
+                    <span class="carousel-counter">1 / 1</span>
+                </div>
+                <div class="hw-desc-box">
+                    <p>This project makes me laugh every time I look back it. I did this project the month between my summer camp and the start of school, which sounds like a lot until you factor in my rush internship, some training for races, and preparing for the school year. It took me a while to decide on what parts I want, and even longer to figure out how I was going to make this work. Looking back, I should've spent a lot more time doing research. I found a CAD file online to reference off of, then adjusted everything to fit my parts. After printing, assembling came pretty quick. This project alone traumatized me, and I am not longer able to plug in my battery without feeling an overwhelming, gripping sense of dread. I ended up only wiring 3 of the 6 motors before school started, so I suppose this "6 dof arm" is now a 3 dof arm, and its lost limbs will forever be missed.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. VEX ROBOTICS (Left: Photos | Right: Description) -->
+        <section class="hw-card">
+            <div class="hw-header">
+                <h2>A Dabble of VEX Robotics</h2>
+                <span class="hw-date">Est. Started: Summer 2026</span>
+            </div>
+            <div class="hw-split">
+                <div class="carousel-box" data-carousel>
+                    <div class="carousel-slide active"><img src="VexV1.png" alt="VexV1"></div>
+                    <div class="carousel-slide"><img src="VexV2.png" alt="VexV2"></div>
+                    <div class="carousel-slide"><img src="VexV3.png" alt="VexV3"></div>
+                    <button class="carousel-btn prev" aria-label="Previous photo">&#10094;</button>
+                    <button class="carousel-btn next" aria-label="Next photo">&#10095;</button>
+                    <span class="carousel-counter">1 / 3</span>
+                </div>
+                <div class="hw-desc-box">
+                    <p>I did a vex camp during the summer between my sophomore and junior year. Interesting camp. Honestly, I wasn't a big fan of vex to begin with, and I still am not. I don't know, it's just strange to me. I've done mechatronics work and a touch of robotics research, so vex seemed like a big step down for me. Overall, it thought me a lot about interpersonal coordination and programming, which is my achilles heel. My software stuff might seem impressive, and i'll say thank you if anyone compliments me, but god those took way way way too long. I aged at least a decade from the pendulum alone. Anyway, I digress. Watch my robot transform from a junk of metal to a junk of metal and cardboard. Yay me.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ARDUINO SYSTEMS (Right: Photos | Left: Description) -->
+        <section class="hw-card">
+            <div class="hw-header">
+                <h2>Arduino</h2>
+                <span class="hw-date">Est. Started: Spring 2026</span>
+            </div>
+            <div class="hw-split reverse">
+                <div class="carousel-box" data-carousel>
+                    <div class="carousel-slide active"><img src="ARDTime.png" alt="ARDTime"></div>
+                    <div class="carousel-slide"><img src="ARDRadar.png" alt="ARDRadar"></div>
+                    <div class="carousel-slide"><img src="ARDHW67.png" alt="ARDHW67"></div>
+                    <div class="carousel-slide"><img src="ARDD.png" alt="ARDD"></div>
+                    <button class="carousel-btn prev" aria-label="Previous photo">&#10094;</button>
+                    <button class="carousel-btn next" aria-label="Next photo">&#10095;</button>
+                    <span class="carousel-counter">1 / 4</span>
+                </div>
+                <div class="hw-desc-box">
+                    <p>I got a cheap arduino kit during the spring break of my sophomore year. I played around a bit, looked at projects online, and starting figuring out how to program in arduino ide. Bottom line? I can't code for the life of me. I need a textbook or access to public forums or, better yet, my brother.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ORIGAMI & 3D PRINTS (Left: Photos | Right: Description) -->
+        <section class="hw-card">
+            <div class="hw-header">
+                <h2>Origami 3D Prints</h2>
+                <span class="hw-date">Est. Started: Early 2026</span>
+            </div>
+            <div class="hw-split">
+                <div class="carousel-box" data-carousel>
+                    <div class="carousel-slide active"><img src="PringlePrint.png" alt="PringlePrint"></div>
+                    <div class="carousel-slide"><img src="PringlePrintFlat.png" alt="PringlePrintFlat"></div>
+                    <div class="carousel-slide"><img src="ParajitaPrint.png" alt="ParajitaPrint"></div>
+                    <div class="carousel-slide"><img src="MOPrint.png" alt="MOPrint"></div>
+                    <div class="carousel-slide"><img src="MOFinal.png" alt="MOFinal"></div>
+                    <div class="carousel-slide"><img src="MOCAD.png" alt="MOCAD"></div>
+                    <button class="carousel-btn prev" aria-label="Previous photo">&#10094;</button>
+                    <button class="carousel-btn next" aria-label="Next photo">&#10095;</button>
+                    <span class="carousel-counter">1 / 6</span>
+                </div>
+                <div class="hw-desc-box">
+                    <p>Getting a 3d printer for my 16th birthday really kicked everything off. I started looking into origami, which was my fixation of the year. I don't show it here, but I printed a lot more designs, and I was looking into printing art, such as Kumiko boards inspired by a guy on youtube. I also printed a vast variety of sillies, such as lizards for my teachers' birthdays and fidget toys to sell during my school's annual Giveathon event.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        document.querySelectorAll('[data-carousel]').forEach(carousel => {
+            const slides = carousel.querySelectorAll('.carousel-slide');
+            const counter = carousel.querySelector('.carousel-counter');
+            const prevBtn = carousel.querySelector('.prev');
+            const nextBtn = carousel.querySelector('.next');
+            let index = 0;
+            let touchStartX = 0;
+
+            function showSlide(newIndex) {
+                slides[index].classList.remove('active');
+                index = (newIndex + slides.length) % slides.length;
+                slides[index].classList.add('active');
+                counter.textContent = `${index + 1} / ${slides.length}`;
+            }
+
+            if (prevBtn && nextBtn) {
+                prevBtn.addEventListener('click', () => showSlide(index - 1));
+                nextBtn.addEventListener('click', () => showSlide(index + 1));
+            }
+
+            carousel.addEventListener('touchstart', e => {
+                touchStartX = e.changedTouches[0].screenX;
+            }, { passive: true });
+
+            carousel.addEventListener('touchend', e => {
+                const diff = e.changedTouches[0].screenX - touchStartX;
+                if (Math.abs(diff) > 40) {
+                    showSlide(diff < 0 ? index + 1 : index - 1);
+                }
+            }, { passive: true });
+        });
+    </script>
+
+</body>
+</html>
